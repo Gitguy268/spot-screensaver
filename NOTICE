@@ -12,7 +12,9 @@ The cabin, the garden, the procedural textures and the galloping dog (src/three/
 Spot-light HD (github.com/Gitguy268/spot-light-hd) by the same author, MIT. The vector gallop
 (src/vector/traced/gallop.js) is traced from renders of that dog and is MIT too.
 
-Pictures of Spot that are NOT covered by the MIT licence (ask before reusing them):
+Pictures of Spot that are NOT covered by the MIT licence. They are licensed under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/) by Lucas Van De Weerd, and collected at
+https://gitguy268.github.io/spot-gallery/:
 - assets/spot-blanket.glb: an AI-generated 3D model of the author's dog in a blanket, made for
   the author, with its textures resized for the web (blender/prepare_scan.py).
 - assets/spot-bandana.webp: an AI-generated portrait of the author's dog, shown as the framed
