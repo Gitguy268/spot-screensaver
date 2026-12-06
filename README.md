@@ -205,4 +205,4 @@ Issues and pull requests are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Ch
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). three.js keeps its own licence. The pictures of Spot are not covered by the MIT licence: the 3D model, the portrait and the traced vector Spot. See [NOTICE](NOTICE).
+MIT, see [LICENSE](LICENSE). three.js keeps its own licence. The pictures of Spot (the 3D model, the portrait and the traced vector Spot) are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) instead of MIT; they are also in the [Spot gallery](https://gitguy268.github.io/spot-gallery/). See [NOTICE](NOTICE).
