@@ -22,9 +22,7 @@ Spot is a two-year-old black lab with a red collar. In this screensaver he sits 
 
 There are two looks. The **3D** version is a three.js scene with a 3D model of Spot. The **vector** version is an SVG illustration traced from his portrait. **Both** takes turns, one loop each. Everything is one self-contained `index.html`, which the macOS screen saver bundle carries inside it.
 
-<!-- live-links -->
 **Live:** [gitguy268.github.io/spot-screensaver](https://gitguy268.github.io/spot-screensaver/) · [gitguy268-spot-screensaver.vercel.app](https://gitguy268-spot-screensaver.vercel.app)
-<!-- /live-links -->
 
 ## Install the macOS screen saver
 
@@ -100,7 +98,6 @@ Lengths, prey and camera moves are random, so the loop doesn't repeat exactly.
   <img src="docs/vector-dream.jpg" alt="Vector Spot galloping across a meadow with hills, trees and clouds, after a butterfly" width="425">
 </p>
 
-<!-- run-steps:start -->
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -121,7 +118,6 @@ npm run build     # rebuilds ./index.html from src/
 npm run saver     # builds dist/SpotScreensaver.saver.zip (macOS, needs the Xcode Command Line Tools)
 bash macos/build.sh --install   # …and copies it to ~/Library/Screen Savers
 ```
-<!-- run-steps:end -->
 
 ## How it works
 
