@@ -16,7 +16,7 @@
     "saver": "bash macos/build.sh"
   },
   "dependencies": {
-    "three": "0.187.0"
+    "three": "0.188.0"
   },
   "devDependencies": {
     "imagetracerjs": "1.2.6",
